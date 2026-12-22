@@ -2,6 +2,7 @@
 #EXT-X-VERSION:3
 
 #EXT-X-MEDIA:URI="01-get-your-rotom-running/playlist.m3u8",TYPE=AUDIO,GROUP-ID="default-audio-group",LANGUAGE="en",NAME="English",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2"
+#EXT-X-MEDIA:URI="01-motisma-un-pokemon-bien-malicieux/playlist.m3u8",TYPE=AUDIO,GROUP-ID="default-audio-group",LANGUAGE="fr",NAME="French",DEFAULT=NO,AUTOSELECT=YES,CHANNELS="2"
 
 #EXT-X-STREAM-INF:BANDWIDTH=6000000,RESOLUTION=1920x1080,AUDIO="default-audio-group"
 1080/playlist.m3u8
