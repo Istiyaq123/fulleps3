@@ -1,7 +1,7 @@
 #EXTM3U
 #EXT-X-VERSION:3
 
-#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="default-audio-group",NAME="Spanish",LANGUAGE="es",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="02-vilde-Pokemon-pa-afveje/playlist.m3u8"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="default-audio-group",NAME="Dutch",LANGUAGE="nl",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="02-vilde-Pokemon-pa-afveje/playlist.m3u8"
 
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="default-audio-group",NAME="Russian",LANGUAGE="ru",DEFAULT=NO,AUTOSELECT=YES,CHANNELS="2",URI="ru/playlist.m3u8"
 
