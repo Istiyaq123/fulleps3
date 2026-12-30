@@ -7,6 +7,8 @@
 
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="default-audio-group",NAME="Portuguese (Brazil)",LANGUAGE="pt-br",DEFAULT=NO,AUTOSELECT=YES,CHANNELS="2",URI="br/playlist.m3u8"
 
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="default-audio-group",NAME="Dutch",LANGUAGE="nl",DEFAULT=NO,AUTOSELECT=YES,CHANNELS="2",URI="04-omgaan-met-defensieve-types/playlist.m3u8"
+
 #EXT-X-STREAM-INF:BANDWIDTH=6000000,RESOLUTION=1920x1080,CODECS="avc1.640028,mp4a.40.2",AUDIO="default-audio-group"
 1080/playlist.m3u8
 
